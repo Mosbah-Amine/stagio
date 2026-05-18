@@ -21,11 +21,10 @@
             <span class="pill">
               📅
               <span v-if="internship.startDate && internship.endDate">
-                {{ (internship.startDate || '').split('T')[0] }} – {{ (internship.endDate || '').split('T')[0] }}
+                {{ (internship.startDate || '').split('T')[0] }} –
+                {{ (internship.endDate || '').split('T')[0] }}
               </span>
-              <span v-else>
-                🕐 {{ internship.duration }} months
-              </span>
+              <span v-else> 🕐 {{ internship.duration }} months </span>
             </span>
           </div>
         </section>

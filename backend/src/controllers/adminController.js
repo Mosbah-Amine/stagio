@@ -594,9 +594,10 @@ exports.getPendingValidations = async (req, res) => {
       position: validation.offer.jobTitle,
       offerDescription: validation.offer.description || "",
       location: validation.offer.location,
-      duration: validation.offer.startDate && validation.offer.endDate
-        ? `${new Date(validation.offer.startDate).toISOString().split('T')[0]} – ${new Date(validation.offer.endDate).toISOString().split('T')[0]}`
-        : null,
+      duration:
+        validation.offer.startDate && validation.offer.endDate
+          ? `${new Date(validation.offer.startDate).toISOString().split("T")[0]} – ${new Date(validation.offer.endDate).toISOString().split("T")[0]}`
+          : null,
       offerType: validation.offer.type || "",
       offerSalary: validation.offer.salary ?? null,
       offerDeadline: validation.offer.applicationDeadline,
@@ -720,9 +721,10 @@ exports.getAllValidations = async (req, res) => {
       position: validation.offer.jobTitle,
       offerDescription: validation.offer.description || "",
       location: validation.offer.location,
-      duration: validation.offer.startDate && validation.offer.endDate
-        ? `${new Date(validation.offer.startDate).toISOString().split('T')[0]} – ${new Date(validation.offer.endDate).toISOString().split('T')[0]}`
-        : null,
+      duration:
+        validation.offer.startDate && validation.offer.endDate
+          ? `${new Date(validation.offer.startDate).toISOString().split("T")[0]} – ${new Date(validation.offer.endDate).toISOString().split("T")[0]}`
+          : null,
       offerType: validation.offer.type || "",
       offerSalary: validation.offer.salary ?? null,
       offerDeadline: validation.offer.applicationDeadline,

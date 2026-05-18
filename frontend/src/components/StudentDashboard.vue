@@ -146,7 +146,9 @@
                 <div class="offer-meta">
                   <span class="work-type" :class="offer.type.toLowerCase()">{{ offer.type }}</span>
                   <span class="meta-dot">·</span>
-                  <span v-if="offer.startDate && offer.endDate">{{ offer.startDate }} – {{ offer.endDate }}</span>
+                  <span v-if="offer.startDate && offer.endDate"
+                    >{{ offer.startDate }} – {{ offer.endDate }}</span
+                  >
                   <span v-else>{{ offer.duration }} months</span>
                   <span class="meta-dot">·</span>
                   <span>{{ offer.salaryMin }}–{{ offer.salaryMax }} DZD/mo</span>
@@ -204,7 +206,9 @@
                       offer.type
                     }}</span>
                     <span class="meta-dot">·</span>
-                    <span v-if="offer.startDate && offer.endDate">{{ offer.startDate }} – {{ offer.endDate }}</span>
+                    <span v-if="offer.startDate && offer.endDate"
+                      >{{ offer.startDate }} – {{ offer.endDate }}</span
+                    >
                     <span v-else>{{ offer.duration }} months</span>
                     <span class="meta-dot">·</span>
                     <span>{{ offer.salaryMin }}–{{ offer.salaryMax }} DZD/mo</span>
@@ -536,12 +540,12 @@ const loadStudentApplications = async () => {
     const list = response?.data?.applications || []
     applications.value = list.map(mapApplicationToCard)
     appliedOfferIds.value = new Set(list.map((application) => application.offerId).filter(Boolean))
-    
+
     // Check for active (VALIDATED) internship
-    const activeInternship = list.find((app) => 
-      app.internshipValidation && app.internshipValidation.status === 'VALIDATED'
+    const activeInternship = list.find(
+      (app) => app.internshipValidation && app.internshipValidation.status === 'VALIDATED',
     )
-    
+
     if (activeInternship) {
       hasActiveInternship.value = true
       activeInternshipOffer.value = activeInternship.offer

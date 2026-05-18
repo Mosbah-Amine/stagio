@@ -202,7 +202,9 @@
                 <span class="work-type" :class="internship.type.toLowerCase()">{{
                   internship.type
                 }}</span>
-                <span v-if="internship.startDate && internship.endDate">📅 {{ internship.startDate }} – {{ internship.endDate }}</span>
+                <span v-if="internship.startDate && internship.endDate"
+                  >📅 {{ internship.startDate }} – {{ internship.endDate }}</span
+                >
                 <span v-else>📅 {{ internship.duration }} months</span>
                 <span>👤 {{ internship.applied }} applied</span>
               </div>
@@ -444,16 +446,16 @@ const loadStudentApplications = async () => {
   try {
     const response = await applicationAPI.getStudentApplications()
     const applications = response?.data?.applications || []
-    
+
     // Track applied offers
     const ids = new Set(applications.map((app) => app.offerId).filter(Boolean))
     appliedOfferIds.value = ids
-    
+
     // Check for active (VALIDATED) internship
-    const activeInternship = applications.find((app) => 
-      app.internshipValidation && app.internshipValidation.status === 'VALIDATED'
+    const activeInternship = applications.find(
+      (app) => app.internshipValidation && app.internshipValidation.status === 'VALIDATED',
     )
-    
+
     if (activeInternship) {
       hasActiveInternship.value = true
       activeInternshipOffer.value = activeInternship.offer

@@ -204,7 +204,7 @@ exports.getCompanyCandidates = async (req, res) => {
       });
     }
 
-     // build student select dynamically to support deployments where digitalCv model may be absent
+    // build student select dynamically to support deployments where digitalCv model may be absent
     const studentSelect = {
       id: true,
       name: true,

@@ -56,9 +56,15 @@ exports.getProfile = async (req, res) => {
     }
 
     const [profile, experiences, projects, digitalCv] = await Promise.all([
-      prisma.studentProfile.findUnique({ where: { userId: studentId } }).catch(() => null),
-      prisma.studentExperience.findMany({ where: { studentId }, orderBy: { createdAt: "desc" } }).catch(() => []),
-      prisma.studentProject.findMany({ where: { studentId }, orderBy: { createdAt: "desc" } }).catch(() => []),
+      prisma.studentProfile
+        .findUnique({ where: { userId: studentId } })
+        .catch(() => null),
+      prisma.studentExperience
+        .findMany({ where: { studentId }, orderBy: { createdAt: "desc" } })
+        .catch(() => []),
+      prisma.studentProject
+        .findMany({ where: { studentId }, orderBy: { createdAt: "desc" } })
+        .catch(() => []),
       prisma.digitalCv.findUnique({ where: { studentId } }).catch(() => null),
     ]);
 

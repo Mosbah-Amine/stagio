@@ -127,7 +127,9 @@
               @click="downloadCandidateAgreement(candidate)"
             >
               <template v-if="candidate.agreementPdfUrl">Agreement PDF</template>
-              <template v-else-if="candidate.internshipValidationStatus === 'REJECTED'"><span class="rejected-text">Not accepted by admin</span></template>
+              <template v-else-if="candidate.internshipValidationStatus === 'REJECTED'"
+                ><span class="rejected-text">Not accepted by admin</span></template
+              >
               <template v-else>Agreement Pending</template>
             </button>
             <button
@@ -999,7 +1001,7 @@ onMounted(() => {
 
 .rejected-action-btn {
   background: transparent;
-  border: 1px solid rgba(190,18,60,0.14);
+  border: 1px solid rgba(190, 18, 60, 0.14);
   color: #9f1239;
   padding: 0.45rem 0.8rem;
   border-radius: 8px;

@@ -282,10 +282,15 @@
                 <td>
                   <div class="actions">
                     <button class="btn view" @click="openUserProfileModal(user.id)">👁 View</button>
-                    <button class="btn suspend unsuspend" @click="openActionConfirm('verify', user.id)">
+                    <button
+                      class="btn suspend unsuspend"
+                      @click="openActionConfirm('verify', user.id)"
+                    >
                       ✅ Verify
                     </button>
-                    <button class="btn delete" @click="openActionConfirm('delete', user.id)">🗑 Delete</button>
+                    <button class="btn delete" @click="openActionConfirm('delete', user.id)">
+                      🗑 Delete
+                    </button>
                   </div>
                 </td>
               </tr>
@@ -394,7 +399,11 @@
 
         <p class="confirm-text">{{ actionConfirm.message }}</p>
         <p class="confirm-subtext">
-          {{ actionConfirm.kind === 'delete' ? 'This user will be removed permanently.' : 'The verification status will be updated immediately.' }}
+          {{
+            actionConfirm.kind === 'delete'
+              ? 'This user will be removed permanently.'
+              : 'The verification status will be updated immediately.'
+          }}
         </p>
 
         <div class="modal-actions">

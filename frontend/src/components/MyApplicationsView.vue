@@ -108,7 +108,9 @@
             </div>
 
             <div class="details-row">
-              <span v-if="offer.startDate && offer.endDate">📅 {{ offer.startDate }} – {{ offer.endDate }}</span>
+              <span v-if="offer.startDate && offer.endDate"
+                >📅 {{ offer.startDate }} – {{ offer.endDate }}</span
+              >
               <span v-else>🕐 {{ offer.duration }}</span>
               <span>💰 {{ offer.salary }}</span>
             </div>

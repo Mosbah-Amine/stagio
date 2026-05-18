@@ -58,17 +58,11 @@
           <div class="two-col">
             <div class="field-group">
               <label>Start Date</label>
-              <input
-                v-model="form.startDate"
-                type="date"
-              />
+              <input v-model="form.startDate" type="date" />
             </div>
             <div class="field-group">
               <label>End Date</label>
-              <input
-                v-model="form.endDate"
-                type="date"
-              />
+              <input v-model="form.endDate" type="date" />
             </div>
             <div class="field-group">
               <label>Salary (DZD/month)</label>
@@ -331,17 +325,17 @@ const publishOffer = async () => {
     deadline: form.value.deadline ? '' : 'Application deadline is required.',
   }
 
-    if (errors.value.jobTitle || errors.value.description || errors.value.deadline) return
+  if (errors.value.jobTitle || errors.value.description || errors.value.deadline) return
 
-    // validate date range
-    if (!form.value.startDate || !form.value.endDate) {
-      submitError.value = 'Start date and end date are required.'
-      return
-    }
-    if (new Date(form.value.endDate) < new Date(form.value.startDate)) {
-      submitError.value = 'End date cannot be before start date.'
-      return
-    }
+  // validate date range
+  if (!form.value.startDate || !form.value.endDate) {
+    submitError.value = 'Start date and end date are required.'
+    return
+  }
+  if (new Date(form.value.endDate) < new Date(form.value.startDate)) {
+    submitError.value = 'End date cannot be before start date.'
+    return
+  }
 
   try {
     submitting.value = true
