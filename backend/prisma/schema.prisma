@@ -1,0 +1,292 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  STUDENT
+  COMPANY
+  ADMIN
+}
+
+enum ApplicationStatus {
+  PENDING
+  ACCEPTED
+  VALIDATED
+  REJECTED
+}
+
+enum InternshipValidationStatus {
+  PENDING
+  VALIDATED
+  REJECTED
+}
+
+enum NotificationType {
+  APPLICATION_RECEIVED
+  APPLICATION_ACCEPTED
+  APPLICATION_REJECTED
+  INTERNSHIP_VALIDATED
+  INTERNSHIP_REJECTED
+  PROFILE_VERIFIED
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  role      UserRole
+  name      String
+  verified  Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  studentProfile               StudentProfile?
+  companyProfile               CompanyProfile?
+  adminProfile                 AdminProfile?
+  createdAdmins                AdminProfile[]         @relation("AdminCreatedBy")
+  studentExperiences           StudentExperience[]
+  studentProjects              StudentProject[]
+  studentEducations            StudentEducation[]
+  digitalCv                    DigitalCv?
+  applications                 Application[]
+  studentInternshipValidations InternshipValidation[] @relation("StudentInternshipValidations")
+  validatedInternships         InternshipValidation[] @relation("ValidatedByAdmin")
+  notifications                Notification[]
+
+  @@map("users")
+}
+
+model AdminProfile {
+  id          String   @id @default(uuid())
+  userId      String   @unique
+  createdById String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Relations
+  user      User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdBy User? @relation("AdminCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
+
+  @@map("admins")
+}
+
+model StudentProfile {
+  id         String   @id @default(uuid())
+  userId     String   @unique
+  avatarUrl  String?
+  university String?
+  major      String?
+  year       Int?
+  phone      String?
+  location   String?
+  linkedIn   String?
+  github     String?
+  portfolio  String?
+  education  String?
+  languages  String[] @default([])
+  bio        String?
+  skills     String[]
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("student_profiles")
+}
+
+model StudentExperience {
+  id          String   @id @default(uuid())
+  studentId   String
+  role        String
+  company     String
+  location    String?
+  dates       String?
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  student User @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@map("student_experiences")
+}
+
+model StudentProject {
+  id          String   @id @default(uuid())
+  studentId   String
+  title       String
+  description String?
+  projectUrl  String?
+  tags        String[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  student User @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@map("student_projects")
+}
+
+model StudentEducation {
+  id        String   @id @default(uuid())
+  studentId String
+  diploma   String
+  year      Int?
+  average   Float?
+  mention   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  student User @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@index([studentId])
+  @@map("student_educations")
+}
+
+model DigitalCv {
+  id          String   @id @default(uuid())
+  studentId   String   @unique
+  title       String?
+  summary     String?
+  education   Json?
+  experiences Json?
+  projects    Json?
+  skills      String[]
+  languages   Json?
+  cvPdfUrl    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  student User @relation(fields: [studentId], references: [id], onDelete: Cascade)
+
+  @@map("digital_cvs")
+}
+
+model CompanyProfile {
+  id             String   @id @default(uuid())
+  userId         String   @unique
+  companyName    String
+  logoUrl        String?
+  tagline        String?
+  industry       String?
+  size           String?
+  foundedYear    Int?
+  website        String?
+  linkedIn       String?
+  twitter        String?
+  github         String?
+  phone          String?
+  address        String?
+  mission        String?
+  techStack      String[] @default([])
+  values         String[] @default([])
+  totalInterns   Int?
+  currentInterns Int?
+  hireRate       String?
+  description    String?
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  // Relations
+  user                  User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  offers                Offer[]
+  internshipValidations InternshipValidation[]
+
+  @@map("company_profiles")
+}
+
+model Offer {
+  id                  String   @id @default(uuid())
+  companyId           String
+  jobTitle            String
+  description         String
+  location            String
+  type                String // onsite, remote, hybrid
+  startDate           DateTime
+  endDate             DateTime
+  salary              Int? // DZD/month
+  applicationDeadline DateTime
+  requiredSkills      String[] @default([])
+  status              String   @default("active") // active, closed
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  // Relations
+  company               CompanyProfile         @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  applications          Application[]
+  internshipValidations InternshipValidation[]
+
+  @@index([companyId])
+  @@map("offers")
+}
+
+model Application {
+  id        String            @id @default(uuid())
+  studentId String
+  offerId   String
+  status    ApplicationStatus @default(PENDING)
+  createdAt DateTime          @default(now())
+  updatedAt DateTime          @updatedAt
+
+  student              User                  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  offer                Offer                 @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  internshipValidation InternshipValidation?
+
+  @@unique([studentId, offerId])
+  @@index([studentId])
+  @@index([offerId])
+  @@map("applications")
+}
+
+model InternshipValidation {
+  id              String                     @id @default(uuid())
+  applicationId   String                     @unique
+  companyId       String
+  studentId       String
+  offerId         String
+  status          InternshipValidationStatus @default(PENDING)
+  agreementPdfUrl String?
+  validatedById   String?
+  validatedAt     DateTime?
+  createdAt       DateTime                   @default(now())
+  updatedAt       DateTime                   @updatedAt
+
+  application Application    @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  company     CompanyProfile @relation(fields: [companyId], references: [id], onDelete: Cascade)
+  student     User           @relation("StudentInternshipValidations", fields: [studentId], references: [id], onDelete: Cascade)
+  offer       Offer          @relation(fields: [offerId], references: [id], onDelete: Cascade)
+  validatedBy User?          @relation("ValidatedByAdmin", fields: [validatedById], references: [id], onDelete: SetNull)
+
+  @@index([status])
+  @@index([companyId])
+  @@index([studentId])
+  @@index([offerId])
+  @@map("internship_validations")
+}
+
+model Notification {
+  id               String           @id @default(uuid())
+  userId           String
+  notificationType NotificationType
+  title            String
+  message          String
+  relatedId        String?
+  read             Boolean          @default(false)
+  createdAt        DateTime         @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([read])
+  @@index([createdAt])
+  @@map("notifications")
+}

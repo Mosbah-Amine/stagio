@@ -1,0 +1,728 @@
+
+> stagio-backend@1.0.0 dev
+> nodemon src/server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+🚀 Server running on port 3000
+📝 Environment: development
+Error listing routes TypeError: Cannot read properties of undefined (reading 'stack')
+    at /Users/mac/stagio/backend/src/server.js:29:17
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+    at processParams (/Users/mac/stagio/backend/node_modules/router/index.js:582:12)
+    at next (/Users/mac/stagio/backend/node_modules/router/index.js:291:5)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:688:15
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+/Users/mac/stagio/backend/src/controllers/notificationController.js:220
+
+
+
+SyntaxError: Unexpected end of input
+    at wrapSafe (node:internal/modules/cjs/loader:1624:18)
+    at Module._compile (node:internal/modules/cjs/loader:1666:20)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/controllers/adminController.js:3:32)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+/Users/mac/stagio/backend/src/controllers/notificationController.js:220
+
+
+
+SyntaxError: Unexpected end of input
+    at wrapSafe (node:internal/modules/cjs/loader:1624:18)
+    at Module._compile (node:internal/modules/cjs/loader:1666:20)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/controllers/adminController.js:3:32)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+/Users/mac/stagio/backend/src/controllers/notificationController.js:220
+
+
+
+SyntaxError: Unexpected end of input
+    at wrapSafe (node:internal/modules/cjs/loader:1624:18)
+    at Module._compile (node:internal/modules/cjs/loader:1666:20)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/controllers/adminController.js:3:32)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  override existing env vars with { override: true }
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+/Users/mac/stagio/backend/src/controllers/notificationController.js:234
+
+
+
+SyntaxError: Unexpected end of input
+    at wrapSafe (node:internal/modules/cjs/loader:1624:18)
+    at Module._compile (node:internal/modules/cjs/loader:1666:20)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/controllers/adminController.js:3:32)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+(node:54867) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 exit listeners added to [Bus]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+node:internal/modules/cjs/loader:1372
+  throw err;
+  ^
+
+Error: Cannot find module './notificationController'
+Require stack:
+- /Users/mac/stagio/backend/src/controllers/adminController.js
+- /Users/mac/stagio/backend/src/routes/authRoutes.js
+- /Users/mac/stagio/backend/src/server.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1369:15)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Module._load (node:internal/modules/cjs/loader:1179:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+    at require (node:internal/modules/helpers:135:16)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/controllers/adminController.js:3:32)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/Users/mac/stagio/backend/src/controllers/adminController.js',
+    '/Users/mac/stagio/backend/src/routes/authRoutes.js',
+    '/Users/mac/stagio/backend/src/server.js'
+  ]
+}
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+/Users/mac/stagio/backend/node_modules/router/lib/route.js:228
+        throw new TypeError('argument handler must be a function')
+        ^
+
+TypeError: argument handler must be a function
+    at Route.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/lib/route.js:228:15)
+    at Router.<computed> [as get] (/Users/mac/stagio/backend/node_modules/router/index.js:448:19)
+    at Object.<anonymous> (/Users/mac/stagio/backend/src/routes/notificationRoutes.js:6:8)
+    at Module._compile (node:internal/modules/cjs/loader:1692:14)
+    at Object..js (node:internal/modules/cjs/loader:1824:10)
+    at Module.load (node:internal/modules/cjs/loader:1427:32)
+    at Module._load (node:internal/modules/cjs/loader:1250:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)
+    at Module.require (node:internal/modules/cjs/loader:1449:12)
+
+Node.js v24.3.0
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+🚀 Server running on port 3000
+📝 Environment: development
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."studentId", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."createdAt", "public"."student_projects"."updatedAt" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" = $1 ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."studentId", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."createdAt", "public"."digital_cvs"."updatedAt" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."studentId", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."createdAt", "public"."student_experiences"."updatedAt" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" = $1 ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query 
+      SELECT
+        "id",
+        "studentId",
+        "diploma",
+        "year",
+        "average",
+        "mention",
+        "createdAt",
+        "updatedAt"
+      FROM "student_educations"
+      WHERE "studentId" = $1
+      ORDER BY "year" DESC NULLS LAST, "createdAt" DESC
+    
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."studentId", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."createdAt", "public"."student_projects"."updatedAt" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" = $1 ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."studentId", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."createdAt", "public"."digital_cvs"."updatedAt" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."studentId", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."createdAt", "public"."student_experiences"."updatedAt" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" = $1 ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query 
+      SELECT
+        "id",
+        "studentId",
+        "diploma",
+        "year",
+        "average",
+        "mention",
+        "createdAt",
+        "updatedAt"
+      FROM "student_educations"
+      WHERE "studentId" = $1
+      ORDER BY "year" DESC NULLS LAST, "createdAt" DESC
+    
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE 1=1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $1
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE ("public"."company_profiles"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."users"."id", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" = $1 OFFSET $2
+prisma:query INSERT INTO "public"."offers" ("id","companyId","jobTitle","description","location","type","duration","salary","applicationDeadline","requiredSkills","status","createdAt","updatedAt") VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13) RETURNING "public"."offers"."id"
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."id" = $1 LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" = $1 OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query COMMIT
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."studentId", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."createdAt", "public"."digital_cvs"."updatedAt" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."studentId", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."createdAt", "public"."student_experiences"."updatedAt" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" = $1 ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."studentId", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."createdAt", "public"."student_projects"."updatedAt" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" = $1 ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query 
+      SELECT
+        "id",
+        "studentId",
+        "diploma",
+        "year",
+        "average",
+        "mention",
+        "createdAt",
+        "updatedAt"
+      FROM "student_educations"
+      WHERE "studentId" = $1
+      ORDER BY "year" DESC NULLS LAST, "createdAt" DESC
+    
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."studentId", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."createdAt", "public"."digital_cvs"."updatedAt" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."studentId", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."createdAt", "public"."student_experiences"."updatedAt" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" = $1 ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."studentId", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."createdAt", "public"."student_projects"."updatedAt" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" = $1 ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query 
+      SELECT
+        "id",
+        "studentId",
+        "diploma",
+        "year",
+        "average",
+        "mention",
+        "createdAt",
+        "updatedAt"
+      FROM "student_educations"
+      WHERE "studentId" = $1
+      ORDER BY "year" DESC NULLS LAST, "createdAt" DESC
+    
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."status" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+Get notifications request user: {
+  id: '27515743-5367-4249-810e-ca773cec6a84',
+  email: 'mosbahamine2006@gmail.com',
+  role: 'STUDENT',
+  iat: 1777892733,
+  exp: 1778497533
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."studentId" = $1 ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5) OFFSET $6
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE 1=1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $1
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt" FROM "public"."offers" WHERE ("public"."offers"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" = $1 OFFSET $2
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE (("public"."applications"."studentId" = $1 AND "public"."applications"."offerId" = $2) AND 1=1) LIMIT $3 OFFSET $4
+prisma:query INSERT INTO "public"."applications" ("id","studentId","offerId","status","createdAt","updatedAt") VALUES ($1,$2,$3,CAST($4::text AS "public"."ApplicationStatus"),$5,$6) RETURNING "public"."applications"."id"
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" WHERE "public"."applications"."id" = $1 LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."offers"."id", "public"."offers"."jobTitle", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."companyId" FROM "public"."offers" WHERE "public"."offers"."id" = $1 OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1) OFFSET $2
+prisma:query COMMIT
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId" FROM "public"."company_profiles" WHERE ("public"."company_profiles"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."users"."id" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+Creating notification {
+  userId: '7c90d793-b976-4b6c-a7db-6712120a5e99',
+  type: 'APPLICATION_RECEIVED',
+  title: 'New application for frontend developer',
+  relatedId: 'd63bd6f7-52d9-463b-9b1b-f790bf4d4a7e'
+}
+Error creating notification TypeError: Cannot read properties of undefined (reading 'create')
+    at Object.createNotification (/Users/mac/stagio/backend/src/controllers/notificationController.js:33:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.applyToOffer (/Users/mac/stagio/backend/src/controllers/applicationController.js:86:9)
+Failed to create application notification TypeError: Cannot read properties of undefined (reading 'create')
+    at Object.createNotification (/Users/mac/stagio/backend/src/controllers/notificationController.js:33:47)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.applyToOffer (/Users/mac/stagio/backend/src/controllers/applicationController.js:86:9)
+prisma:query SELECT "public"."company_profiles"."id" FROM "public"."company_profiles" WHERE ("public"."company_profiles"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" LEFT JOIN "public"."offers" AS "j0" ON ("j0"."id") = ("public"."applications"."offerId") WHERE ("j0"."companyId" = $1 AND ("j0"."id" IS NOT NULL)) ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email" FROM "public"."users" WHERE "public"."users"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."offers"."id", "public"."offers"."jobTitle", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."studentId" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" IN ($1) ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."studentId" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" IN ($1) ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."userId" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" IN ($1) OFFSET $2
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."studentId" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" IN ($1) OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id" FROM "public"."company_profiles" WHERE ("public"."company_profiles"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+Get notifications request user: {
+  id: '7c90d793-b976-4b6c-a7db-6712120a5e99',
+  email: 'company@test.com',
+  role: 'COMPANY',
+  iat: 1777892790,
+  exp: 1778497590
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+prisma:query SELECT "public"."users"."id", "public"."users"."email", "public"."users"."name", "public"."users"."role"::text, "public"."users"."verified", "public"."users"."createdAt" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."userId", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."createdAt", "public"."student_profiles"."updatedAt" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."applications"."id", "public"."applications"."studentId", "public"."applications"."offerId", "public"."applications"."status"::text, "public"."applications"."createdAt", "public"."applications"."updatedAt" FROM "public"."applications" LEFT JOIN "public"."offers" AS "j0" ON ("j0"."id") = ("public"."applications"."offerId") WHERE ("j0"."companyId" = $1 AND ("j0"."id" IS NOT NULL)) ORDER BY "public"."applications"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."admins"."id", "public"."admins"."userId", "public"."admins"."createdById", "public"."admins"."createdAt", "public"."admins"."updatedAt" FROM "public"."admins" WHERE "public"."admins"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email", "public"."users"."role"::text, "public"."users"."verified" FROM "public"."users" WHERE ("public"."users"."id" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."users"."id", "public"."users"."name", "public"."users"."email" FROM "public"."users" WHERE "public"."users"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."company_profiles"."id" FROM "public"."company_profiles" WHERE ("public"."company_profiles"."userId" = $1 AND 1=1) LIMIT $2 OFFSET $3
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."tagline", "public"."company_profiles"."industry", "public"."company_profiles"."size", "public"."company_profiles"."foundedYear", "public"."company_profiles"."website", "public"."company_profiles"."linkedIn", "public"."company_profiles"."twitter", "public"."company_profiles"."github", "public"."company_profiles"."phone", "public"."company_profiles"."address", "public"."company_profiles"."mission", "public"."company_profiles"."techStack", "public"."company_profiles"."values", "public"."company_profiles"."totalInterns", "public"."company_profiles"."currentInterns", "public"."company_profiles"."hireRate", "public"."company_profiles"."description", "public"."company_profiles"."createdAt", "public"."company_profiles"."updatedAt" FROM "public"."company_profiles" WHERE "public"."company_profiles"."userId" = $1 OFFSET $2
+prisma:query SELECT "public"."student_experiences"."id", "public"."student_experiences"."role", "public"."student_experiences"."company", "public"."student_experiences"."location", "public"."student_experiences"."dates", "public"."student_experiences"."description", "public"."student_experiences"."studentId" FROM "public"."student_experiences" WHERE "public"."student_experiences"."studentId" IN ($1) ORDER BY "public"."student_experiences"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_profiles"."id", "public"."student_profiles"."avatarUrl", "public"."student_profiles"."university", "public"."student_profiles"."major", "public"."student_profiles"."year", "public"."student_profiles"."phone", "public"."student_profiles"."location", "public"."student_profiles"."linkedIn", "public"."student_profiles"."github", "public"."student_profiles"."portfolio", "public"."student_profiles"."education", "public"."student_profiles"."languages", "public"."student_profiles"."bio", "public"."student_profiles"."skills", "public"."student_profiles"."userId" FROM "public"."student_profiles" WHERE "public"."student_profiles"."userId" IN ($1) OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."companyId", "public"."offers"."jobTitle", "public"."offers"."description", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration", "public"."offers"."salary", "public"."offers"."applicationDeadline", "public"."offers"."requiredSkills", "public"."offers"."status", "public"."offers"."createdAt", "public"."offers"."updatedAt", COALESCE("aggr_selection_0_Application"."_aggr_count_applications", 0) AS "_aggr_count_applications" FROM "public"."offers" LEFT JOIN (SELECT "public"."applications"."offerId", COUNT(*) AS "_aggr_count_applications" FROM "public"."applications" WHERE 1=1 GROUP BY "public"."applications"."offerId") AS "aggr_selection_0_Application" ON ("public"."offers"."id" = "aggr_selection_0_Application"."offerId") WHERE "public"."offers"."companyId" = $1 ORDER BY "public"."offers"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."student_projects"."id", "public"."student_projects"."title", "public"."student_projects"."description", "public"."student_projects"."projectUrl", "public"."student_projects"."tags", "public"."student_projects"."studentId" FROM "public"."student_projects" WHERE "public"."student_projects"."studentId" IN ($1) ORDER BY "public"."student_projects"."createdAt" DESC OFFSET $2
+prisma:query SELECT "public"."company_profiles"."id", "public"."company_profiles"."userId", "public"."company_profiles"."companyName", "public"."company_profiles"."logoUrl", "public"."company_profiles"."industry", "public"."company_profiles"."address" FROM "public"."company_profiles" WHERE "public"."company_profiles"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."users"."id", "public"."users"."verified" FROM "public"."users" WHERE "public"."users"."id" IN ($1) OFFSET $2
+prisma:query SELECT "public"."internship_validations"."id", "public"."internship_validations"."agreementPdfUrl", "public"."internship_validations"."status"::text, "public"."internship_validations"."applicationId" FROM "public"."internship_validations" WHERE "public"."internship_validations"."applicationId" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+prisma:query SELECT "public"."digital_cvs"."id", "public"."digital_cvs"."title", "public"."digital_cvs"."summary", "public"."digital_cvs"."education", "public"."digital_cvs"."experiences", "public"."digital_cvs"."projects", "public"."digital_cvs"."skills", "public"."digital_cvs"."languages", "public"."digital_cvs"."cvPdfUrl", "public"."digital_cvs"."studentId" FROM "public"."digital_cvs" WHERE "public"."digital_cvs"."studentId" IN ($1) OFFSET $2
+prisma:query SELECT "public"."offers"."id", "public"."offers"."jobTitle", "public"."offers"."location", "public"."offers"."type", "public"."offers"."duration" FROM "public"."offers" WHERE "public"."offers"."id" IN ($1,$2,$3,$4,$5,$6) OFFSET $7
+Get notifications request user: {
+  id: '7c90d793-b976-4b6c-a7db-6712120a5e99',
+  email: 'company@test.com',
+  role: 'COMPANY',
+  iat: 1777892790,
+  exp: 1778497590
+}
+Error fetching notifications: TypeError: Cannot read properties of undefined (reading 'findMany')
+    at getNotifications (/Users/mac/stagio/backend/src/controllers/notificationController.js:56:53)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at authMiddleware (/Users/mac/stagio/backend/src/middleware/authMiddleware.js:23:5)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mac/stagio/backend/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mac/stagio/backend/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mac/stagio/backend/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mac/stagio/backend/node_modules/router/lib/layer.js:152:17)
+    at /Users/mac/stagio/backend/node_modules/router/index.js:295:15
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node src/server.js`[39m
+[dotenv@17.3.1] injecting env (5) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+[dotenv@17.3.1] injecting env (5) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+🚀 Server running on port 3000
+📝 Environment: development
